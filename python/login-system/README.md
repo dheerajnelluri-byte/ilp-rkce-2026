@@ -1,0 +1,1 @@
+This project login takes user credintials from unsers sunch as name,mail,password to login.

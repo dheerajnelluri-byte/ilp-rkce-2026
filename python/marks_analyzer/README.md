@@ -1,0 +1,1 @@
+This marks_analyzer analysis the marks of individual students such as average,total,pass.
